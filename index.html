@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Belal Hossain — Photo Editor & Retoucher</title>
+  <meta name="description" content="Professional photo editing & retouching: Jewelry retouching, background removal, ghost mannequin, color correction, product retouching." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="#hero">
+        <img src="assets/logo.svg" alt="Logo" class="logo">
+        <span>Belal Hossain</span>
+      </a>
+      <nav class="nav" id="nav">
+        <a href="#services">Services</a>
+        <a href="#work">Portfolio</a>
+        <a href="#about">About</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#contact" class="btn btn-small">Contact</a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Open menu">☰</button>
+    </div>
+  </header>
+
+  <section class="hero" id="hero">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <h1>Hi, I’m <span class="accent">Belal</span> — Professional Photo Editor</h1>
+        <p>৫+ বছরের অভিজ্ঞতায় <strong>Jewelry Retouching, Background Removal, Masking, Ghost-Mannequin, Color Correction, Product Retouching</strong>— সবকিছুই করি যত্ন ও নিখুঁতভাবে।</p>
+        <div class="hero-cta">
+          <a class="btn" href="#work">See My Work</a>
+          <a class="btn btn-outline" href="#contact">Get a Quote</a>
+        </div>
+        <ul class="badges">
+          <li>24h Quick Turnaround</li>
+          <li>Unlimited Revisions</li>
+          <li>100% Client Satisfaction</li>
+        </ul>
+      </div>
+      <div class="hero-media">
+        <img src="assets/avatar.svg" alt="Belal Hossain portrait" class="hero-avatar">
+        <div class="ba-wrap">
+          <div class="ba-labels">
+            <span>Before</span><span>After</span>
+          </div>
+          <div class="ba-slider" id="baSlider">
+            <img src="assets/before.svg" alt="Before sample">
+            <img src="assets/after.svg" alt="After sample">
+            <input type="range" min="0" max="100" value="50" id="baRange" aria-label="Before after slider">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="services" id="services">
+    <div class="container">
+      <h2>Services</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>Jewelry Retouching</h3>
+          <p>ডাস্ট/স্ক্র্যাচ রিমুভ, কালার এনহ্যান্স, স্টোন শাইন, পারফেক্ট রিফ্লেকশন & শ্যাডো।</p>
+        </article>
+        <article class="card">
+          <h3>Background Removal</h3>
+          <p>ক্লিন কাট-আউট (Pen Tool), ট্রান্সপারেন্ট/সলিড/গ্রেডিয়েন্ট ব্যাকগ্রাউন্ড, ন্যাচারাল শ্যাডো।</p>
+        </article>
+        <article class="card">
+          <h3>Ghost-Mannequin / Neck Joint</h3>
+          <p>ফ্ল্যাট লে/অন-ম্যানেকুইন ইমেজে নিখুঁত নেক জয়েন্ট, ইনভিজিবল ঘোস্ট এফেক্ট।</p>
+        </article>
+        <article class="card">
+          <h3>Color Correction</h3>
+          <p>কনসিসটেন্ট কালার, হোয়াইট ব্যালেন্স, স্কিন টোন ফিক্স, প্রোডাক্ট কালার ম্যাচিং।</p>
+        </article>
+        <article class="card">
+          <h3>Product Retouching</h3>
+          <p>ই-কমার্স রেডি ইমেজ: ডাস্ট ক্লিন, শার্পনিং, লাইন স্ট্রেটেনিং, রিসাইজ ও ক্রপ।</p>
+        </article>
+        <article class="card">
+          <h3>Restoration & Manipulation</h3>
+          <p>ওল্ড ফটো রিস্টোর, অবজেক্ট রিমুভ/অ্যাড, কম্পোজিট, ক্রিয়েটিভ ম্যানিপুলেশন।</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="work" id="work">
+    <div class="container">
+      <h2>Selected Work</h2>
+      <div class="grid">
+        <a href="assets/work1.svg" class="tile" data-lightbox>
+          <img src="assets/work1.svg" alt="Project 1">
+          <span class="cap">Jewelry Shine & Color</span>
+        </a>
+        <a href="assets/work2.svg" class="tile" data-lightbox>
+          <img src="assets/work2.svg" alt="Project 2">
+          <span class="cap">Ghost-Mannequin</span>
+        </a>
+        <a href="assets/work3.svg" class="tile" data-lightbox>
+          <img src="assets/work3.svg" alt="Project 3">
+          <span class="cap">Background Removal</span>
+        </a>
+        <a href="assets/work4.svg" class="tile" data-lightbox>
+          <img src="assets/work4.svg" alt="Project 4">
+          <span class="cap">Color Matching</span>
+        </a>
+        <a href="assets/work5.svg" class="tile" data-lightbox>
+          <img src="assets/work5.svg" alt="Project 5">
+          <span class="cap">Headshot Retouch</span>
+        </a>
+        <a href="assets/work6.svg" class="tile" data-lightbox>
+          <img src="assets/work6.svg" alt="Project 6">
+          <span class="cap">Creative Composite</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="container">
+      <h2>About Me</h2>
+      <p>আমি Belal Hossain— পেশাদার ফটো এডিটর ও রিটাচার। ৫+ বছরের অভিজ্ঞতায় বিশ্বজুড়ে ব্র্যান্ড, এজেন্সি ও ই-কমার্স স্টোরের সাথে কাজ করেছি। আমার ফোকাস: নিখুঁত ডিটেল, কনসিসটেন্সি, আর অন-টাইম ডেলিভারি।</p>
+      <ul class="list">
+        <li>Adobe Photoshop (Expert) • Lightroom • Camera Raw</li>
+        <li>Bulk order friendly • Layer-based workflow • Named/Organized PSDs</li>
+        <li>ফ্রি ট্রায়াল এডিট সম্ভব • NDA/White-label সাপোর্ট</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <h2>Testimonials</h2>
+      <div class="quotes">
+        <figure>
+          <blockquote>“Excellent jewelry retouching. Consistent color and perfect reflections every time.”</blockquote>
+          <figcaption>— Sarah K., E‑commerce Manager</figcaption>
+        </figure>
+        <figure>
+          <blockquote>“Fast turnaround and great communication. My product images look premium now.”</blockquote>
+          <figcaption>— Marco D., Amazon Seller</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="container">
+      <h2>Contact</h2>
+      <p>কাজের জন্য ইনবক্স/মেইল করুন। ২৪ ঘণ্টার মধ্যে রিপ্লাই পাবেন।</p>
+      <div class="contact-grid">
+        <a class="contact-item" href="mailto:hello@example.com?subject=Photo%20Editing%20Inquiry">
+          <strong>Email</strong>
+          <span>hello@example.com</span>
+        </a>
+        <a class="contact-item" href="https://wa.me/8801XXXXXXXXX" target="_blank" rel="noopener">
+          <strong>WhatsApp</strong>
+          <span>+880 1X-XXXX-XXXX</span>
+        </a>
+        <a class="contact-item" href="https://www.linkedin.com/in/your-username" target="_blank" rel="noopener">
+          <strong>LinkedIn</strong>
+          <span>/in/your-username</span>
+        </a>
+      </div>
+      <form class="mini-form" name="contact" data-netlify="true">
+        <input type="hidden" name="form-name" value="contact" />
+        <input required name="name" placeholder="Your Name" />
+        <input required type="email" name="email" placeholder="Your Email" />
+        <textarea required name="message" placeholder="Tell me about your project…"></textarea>
+        <button class="btn" type="submit">Send</button>
+      </form>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <p>© <span id="year"></span> Belal Hossain — Photo Editor & Retoucher</p>
+      <div class="social">
+        <a href="#hero">Top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="lightbox" class="lightbox" aria-hidden="true">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close">&times;</button>
+    <img id="lightboxImg" alt="Preview">
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
